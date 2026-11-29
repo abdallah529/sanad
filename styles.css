@@ -1,30 +1,24 @@
-:root { --bg:#f6f3ec; --card:#fff; --ink:#17302b; --soft:#5b6f6a; --accent:#1f6f5c; --on:#fff; --line:#ddd6c8; }
-@media (prefers-color-scheme: dark) { :root { --bg:#0f1f1c; --card:#18302b; --ink:#eef4f1; --soft:#a3bbb4; --accent:#6fd0b3; --on:#0b1b17; --line:#2c4a43; } }
-* { box-sizing: border-box; }
-[hidden] { display: none !important; }
-body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.7 -apple-system, system-ui, sans-serif;
-  min-height:100dvh; display:flex; flex-direction:column;
-  padding: calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 12px); }
-main { flex:1; display:flex; flex-direction:column; gap:14px; width:100%; max-width:480px; margin:0 auto; }
-footer { text-align:center; font-size:13px; color:var(--soft); margin-top:20px; }
-h1 { font-size:26px; margin:0; text-align:center; } h2 { font-size:19px; margin:0; }
-p { margin:0; }
-button, .button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:14px;
-  padding:12px 16px; min-height:48px; cursor:pointer; text-align:center; text-decoration:none; display:block; }
-.primary { background:var(--accent); color:var(--on); border-color:var(--accent); }
-.help { font-size:30px; font-weight:700; min-height:180px; border-radius:28px; }
-.card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px; display:flex; flex-direction:column; gap:10px; }
-.row { display:flex; gap:10px; } .row > * { flex:1; }
-[aria-pressed="true"] { background:var(--accent); color:var(--on); border-color:var(--accent); }
-textarea, input { font:inherit; width:100%; background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:12px; padding:10px 12px; }
-.sacred { font-family:"Geeza Pro", "Noto Naskh Arabic", serif; font-size:25px; line-height:2.2; text-align:center; }
-.big { font-size:26px; text-align:center; }
-.source, .soft { color:var(--soft); font-size:15px; text-align:center; }
-.user { white-space:pre-wrap; overflow-wrap:anywhere; }
-.center { flex:1; display:flex; flex-direction:column; justify-content:center; gap:16px; }
-.breath { width:180px; height:180px; margin:24px auto; border-radius:50%; background:var(--accent); opacity:.75; animation:breathe 10s ease-in-out infinite; }
+:root { --bg:#f4f1ea; --card:#fbf9f5; --ink:#233b36; --soft:#6d7f7a; --accent:#2f7563; --on:#fff; --glow:#dcebe4; }
+@media (prefers-color-scheme: dark) { :root { --bg:#101c1a; --card:#172825; --ink:#e8f0ed; --soft:#93aaa3; --accent:#8fd3bd; --on:#0d1b17; --glow:#1e3a33; } }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font:19px/1.8 -apple-system, system-ui, sans-serif; min-height:100dvh;
+  display:flex; flex-direction:column; padding:calc(env(safe-area-inset-top) + 24px) 28px calc(env(safe-area-inset-bottom) + 16px); }
+main { flex:1; display:flex; flex-direction:column; width:100%; max-width:440px; margin:0 auto; }
+footer { text-align:center; font-size:12px; color:var(--soft); margin-top:20px; }
+.center { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:32px; text-align:center; }
+.actions { display:flex; flex-direction:column; gap:10px; margin-top:24px; }
+h1 { font-size:24px; font-weight:600; }
+.title { font-size:25px; line-height:1.7; }
+.soft { color:var(--soft); font-size:17px; }
+button, .primary, .quiet { font:inherit; display:block; width:100%; border:0; border-radius:999px; padding:14px; min-height:54px; text-align:center; text-decoration:none; cursor:pointer; }
+.primary { background:var(--accent); color:var(--on); }
+.soft-button { background:var(--glow); color:var(--ink); }
+.quiet { background:none; color:var(--soft); font-size:16px; }
+.circle { width:210px; height:210px; border-radius:50%; display:flex; align-items:center; justify-content:center; text-decoration:none;
+  background:var(--accent); color:var(--on); font-size:34px; box-shadow:0 0 0 22px var(--glow); margin:22px; }
+.sacred { font-family:"Geeza Pro", "Noto Naskh Arabic", serif; font-size:26px; line-height:2.3; }
+.source { color:var(--soft); font-size:14px; margin-top:8px; }
+.plan { background:var(--card); border-radius:24px; padding:22px 18px; width:100%; }
+.breath { width:200px; height:200px; border-radius:50%; background:var(--accent); opacity:.55; animation:breathe 10s ease-in-out infinite; }
 @keyframes breathe { 0%,100% { transform:scale(.55); } 40% { transform:scale(1); } }
 @media (prefers-reduced-motion: reduce) { .breath { animation:none; transform:scale(.8); } }
-#notice { position:fixed; inset-inline:16px; bottom:64px; margin:0; background:#8c2f25; color:#fff; border-radius:12px; padding:12px; text-align:center; }
-.chips { display:flex; flex-wrap:wrap; gap:8px; } .chips > * { flex:1 1 28%; }
-.scale { display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; }

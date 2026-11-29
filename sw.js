@@ -1,14 +1,12 @@
 // The name is a hash of the app files (tests/sw.test.js prints the new one after a change).
-const CACHE = 'companion-ff8154a7b3';
+const CACHE = 'companion-6f4e6252b1';
 const FILES = [
   './',
   './index.html',
   './styles.css',
   './app.js',
-  './store.js',
   './flow.js',
   './content.js',
-  './insights.js',
   './manifest.webmanifest',
   './icons/icon-180.png',
   './icons/icon-192.png',
